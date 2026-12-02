@@ -10,3 +10,39 @@ plan/
 # A craft-fonts checkout used as the optional CRAFT_FONTS_DIR build input (CI and releases put it here).
 /craft-fonts
 .claude/
+
+# ===== HarmonyOS / hvigor build outputs (large, regenerated) =====
+**/build/
+**/.cxx/
+.hvigor/
+/build/
+
+# ===== Local signing overrides (keep placeholder build-profile.json5 tracked) =====
+**/build-profile.local.json5
+**/*.local.json5
+signing/*.p7b
+signing/*.p12
+signing/*.csr
+signing/*.jks
+
+# ===== Generated packages =====
+*.hap
+*.app
+*.hsp
+
+# ===== OHOS package-manager deps (regenerable via `ohpm install`) =====
+oh_modules/
+
+# ===== Downloaded tarballs / local archives =====
+*.tar.gz
+*.tgz
+
+# ===== DevEco IDE regenerable caches (per-project .idea/.deveco) =====
+ohos-app/.idea/.deveco/
+ohos-app/.idea/workspace.xml
+
+# ===== Local device-capture debug artifacts (screenshots / layout dumps) =====
+ohos-app/*.jpeg
+ohos-app/layout.json
+_*.jpeg
+_layout_*.json
