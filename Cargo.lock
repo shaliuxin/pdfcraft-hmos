@@ -6495,6 +6495,19 @@ dependencies = [
 ]
 
 [[package]]
+name = "pdfcraft-ohos"
+version = "0.23.2"
+dependencies = [
+ "pdfcraft-annot",
+ "pdfcraft-cos",
+ "pdfcraft-edit",
+ "pdfcraft-forms",
+ "pdfcraft-organize",
+ "pdfcraft-render",
+ "serde_json",
+]
+
+[[package]]
 name = "pdfcraft-optimize"
 version = "0.23.2"
 dependencies = [
